@@ -112,3 +112,21 @@ footer{background:var(--dk);color:#bfae98;text-align:center;padding:40px 5%}foot
 .whatsapp-float .wa-dot{width:9px;height:9px;border-radius:50%;background:#fff;display:inline-block}
 @media(max-width:859px){#links a{font-size:2rem}}
 @media(max-width:520px){.whatsapp-float{right:12px;bottom:12px;padding:12px 15px;font-size:.82rem}}
+
+
+/* Refined homepage introduction and featured dining-table photograph */
+.home-space{max-width:1240px;margin:0 auto;padding:clamp(56px,8vw,100px) 5%;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(30px,6vw,78px);align-items:center}
+.home-space-photo{min-height:440px;overflow:hidden;border-radius:24px;background:#2a1710;box-shadow:0 24px 60px -34px rgba(35,15,8,.55)}
+.home-space-photo img{display:block;width:100%;height:100%;min-height:440px;object-fit:cover;object-position:center}
+.home-space-copy .eyebrow{color:var(--ember)}
+.home-space-copy h2{font-size:clamp(2.3rem,5vw,4rem);line-height:1.08;margin-bottom:22px}
+.home-space-copy>p:not(.eyebrow){max-width:520px;color:var(--mut);margin:0 0 26px}
+.home-space-actions{display:flex;align-items:center;gap:22px;flex-wrap:wrap}
+.home-space-actions .text-link{color:var(--ember);font-weight:600;text-decoration:none;border-bottom:1px solid var(--gold);padding:8px 0}
+.home-space-actions .text-link:hover{color:var(--ink)}
+.hero h1{letter-spacing:-.025em}
+@media(max-width:799px){
+  .home-space{grid-template-columns:1fr;gap:28px;padding-top:58px;padding-bottom:58px}
+  .home-space-photo,.home-space-photo img{min-height:300px}
+  .home-space-copy h2{font-size:clamp(2.4rem,10vw,3.5rem)}
+}
